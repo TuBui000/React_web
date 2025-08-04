@@ -1,0 +1,17 @@
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.DataAccess.deps.json
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.DataAccess.runtimeconfig.json
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.DataAccess.dll
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.DataAccess.pdb
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.Models.dll
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\bin\Debug\net8.0\Backend.Models.pdb
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.AssemblyInfo.cs
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend..FBE6921F.Up2Date
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.dll
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\refint\Backend.DataAccess.dll
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.pdb
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\Backend.DataAccess.genruntimeconfig.cache
+C:\Users\Admin\Documents\Code TB\.Net-React\Backend.API\Backend.DataAccess\obj\Debug\net8.0\ref\Backend.DataAccess.dll
